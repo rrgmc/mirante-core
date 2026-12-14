@@ -1,5 +1,8 @@
 # <img src="resources/icons/mirante.svg" alt="" width="40" height="40"> Mirante core
 
+> [!WARNING]
+> **Mirante is deprecated in favour of [Mirante Pages](https://github.com/rrgmc/mirantepages).** Mirante became too complex and hard to use, and Mirante Pages is a much simpler app. This repository is no longer maintained.
+
 The core of [Mirante](https://github.com/rrgmc/mirante), a personal desktop dashboard for all of one person's work, in Qt 6 for Windows, macOS and Linux. It holds the app itself, the interface that modules use, the build, and the design documents. To use Mirante, download it from [its releases](https://github.com/rrgmc/mirante/releases).
 
 ![Mirante's main window. The sidebar lists groups, projects and tasks. A root dashboard shows a task's web page and notes above tabs from other tasks.](docs/images/root-dashboard.png)
